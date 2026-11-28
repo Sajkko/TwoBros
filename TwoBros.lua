@@ -1,5 +1,5 @@
 -- ============================================================================
--- TwoBros - Addon dla duetu Protection Paladin + Discipline Priest
+-- TwoBros - Addon for duo Protection Paladin + Discipline Priest
 -- ============================================================================
 
 local ADDON_PREFIX = "TWOBROS_SYNC"
@@ -9,7 +9,7 @@ local MyQuests = {}
 local PartnerQuests = {}
 local PartnerCooldowns = {}
 
--- Konfiguracja sledzonych cooldownow (czas w sekundach)
+-- Config for cooldowns/konfiguracja sledzonych cooldownow (czas w sekundach)
 local TrackedSpells = {
     -- Priest
     ["Inner Focus"] = 180,
@@ -24,7 +24,7 @@ local TrackedSpells = {
 }
 
 -- ============================================================================
--- 1. KOMUNIKACJA (Oficjalne Addon Messages - zero spamu na czacie)
+-- 1. KOMUNIKACJA/Communication
 -- ============================================================================
 
 if C_ChatInfo and C_ChatInfo.RegisterAddonMessagePrefix then
@@ -168,7 +168,7 @@ local function CheckItemForPartner(itemLink)
 end
 
 -- ============================================================================
--- 4. INTERFEJS GRAFICZNY (BackdropTemplate + self)
+-- 4. INTERFACE/INTERFEJS GRAFICZNY (BackdropTemplate + self)
 -- ============================================================================
 
 local backdropTemplate = BackdropTemplateMixin and "BackdropTemplate" or nil
@@ -321,7 +321,7 @@ function TwoBros_ShowLootAlert(itemLink, reason)
     LootFrame:Show()
 end
 -- ============================================================================
--- 5. OBSLUGA ZDARZEN (Zgodna z ograniczeniami API 11.x / Classic Era)
+-- 5. EVENT HANDLING / OBSLUGA ZDARZEN
 -- ============================================================================
 
 local EventFrame = CreateFrame("Frame")
